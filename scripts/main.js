@@ -107,7 +107,7 @@
   function renderFilterBar() {
     if (!filterBar) return;
     const pills = [
-      { id: "all", label: "Semua (6 Bahasa)" },
+      { id: "all", label: "Semua" },
       ...data.languages.map((l) => ({ id: l.id, label: l.name })),
     ];
 
