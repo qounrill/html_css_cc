@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Responsive Breakpoints — Desktop, Tablet, Mobile
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .gallery-card--ghost-left,
+  .gallery-card--ghost-right {
+    display: none;
+  }
+
+  .gallery-card {
+    flex: 0 0 124px;
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --section-space: 64px;
+  }
+
+  .navbar-grid {
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .nav-group {
+    display: none;
+  }
+
+  .brand-wordmark {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+    grid-column: 3;
+  }
+
+  /* Curved gallery turns into smooth horizontal snap strip on tablet */
+  .curved-gallery-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .curved-gallery-stage {
+    justify-content: flex-start;
+    padding-inline: 24px;
+    perspective: none;
+  }
+
+  .gallery-card[data-pos] {
+    height: 224px;
+    flex: 0 0 165px;
+    transform: none;
+  }
+
+  .hero-highlights {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 480px;
+  }
+
+  .bento-row--top,
+  .bento-row--bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase-grid,
+  .languages-grid,
+  .guide-grid,
+  .conclusion-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --section-space: 52px;
+  }
+
+  .container-nav,
+  .container-main,
+  .container-bento {
+    padding-inline: 18px;
+  }
+
+  .hero-section {
+    padding-top: 28px;
+    padding-bottom: 36px;
+  }
+
+  .bento-card {
+    min-height: 200px;
+    padding: 20px;
+  }
+
+  .bento-card__visual {
+    flex-direction: column;
+  }
+
+  .bento-platform-grid {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .lang-columns,
+  .pros-cons-grid,
+  .glossary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .table-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .conclusion-card {
+    padding: 24px 20px;
+  }
+
+  .filter-pill {
+    min-height: 44px;
+  }
+}

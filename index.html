@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mengenal 6 Bahasa Pemrograman</title>
+  <meta
+    name="description"
+    content="Materi lengkap mengenal 6 bahasa pemrograman: pengertian, fungsi, C++, Python, Java, JavaScript, PHP, C#, tabel perbandingan, panduan memilih, dan istilah penting."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/styles.css" />
+  <link rel="stylesheet" href="styles/responsive.css" />
+</head>
+<body>
+  <!-- Top Navbar (3-Zone Editorial Bar matching Reference) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container-nav">
+      <nav class="navbar-grid" aria-label="Navigasi utama">
+        <ul class="nav-group nav-group--left">
+          <li><a class="nav-link" href="#pengertian">Pengertian</a></li>
+          <li><a class="nav-link" href="#fungsi">Fungsi</a></li>
+          <li><a class="nav-link" href="#bahasa">Bahasa</a></li>
+          <li><a class="nav-link" href="#perbandingan">Perbandingan</a></li>
+        </ul>
+
+        <a class="brand-wordmark" href="#top">6 Bahasa</a>
+
+        <div class="nav-group nav-group--right">
+          <a class="nav-link" href="#memilih">Memilih</a>
+          <a class="nav-link" href="#istilah">Istilah</a>
+          <a class="nav-link" href="#kesimpulan">Kesimpulan</a>
+          <a class="pill-cta pill-cta--sm" href="#bahasa-explorer">
+            <span>Pelajari</span>
+            <span class="pill-cta__circle" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Buka menu navigasi"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-drawer__list">
+        <li><a class="mobile-drawer__link" href="#pengertian">Pengertian</a></li>
+        <li><a class="mobile-drawer__link" href="#fungsi">Fungsi</a></li>
+        <li><a class="mobile-drawer__link" href="#bahasa">Enam Bahasa</a></li>
+        <li><a class="mobile-drawer__link" href="#perbandingan">Perbandingan Singkat</a></li>
+        <li><a class="mobile-drawer__link" href="#memilih">Cara Memilih</a></li>
+        <li><a class="mobile-drawer__link" href="#istilah">Istilah Penting</a></li>
+        <li><a class="mobile-drawer__link" href="#kesimpulan">Kesimpulan</a></li>
+      </ul>
+      <a class="pill-cta pill-cta--lg" href="#bahasa-explorer">
+        <span>Pelajari 6 Bahasa</span>
+        <span class="pill-cta__circle" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero + Curved 6-Card Gallery + 3-Column Strip -->
+    <section class="hero-section" id="pengertian">
+      <div class="hero-header">
+        <h1 class="hero-title">
+          <span class="hero-title__serif">Bahasa Pemrograman,</span>
+          <span class="hero-title__sans">Mengenal 6 Bahasa Pemrograman</span>
+        </h1>
+        <p class="hero-subtitle">
+          Bahasa yang digunakan manusia untuk memberikan instruksi kepada komputer melalui kode yang mengikuti aturan sintaks untuk menjalankan tugas tertentu.
+        </p>
+        <a class="pill-cta pill-cta--lg" href="#bahasa-explorer">
+          <span>Mulai Jelajahi Materi</span>
+          <span class="pill-cta__circle" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Concave 3D Panoramic Gallery of the 6 Languages -->
+      <div class="curved-gallery-wrap" aria-label="Galeri enam bahasa pemrograman">
+        <div class="curved-gallery-stage" id="curvedGalleryStage"></div>
+      </div>
+
+      <!-- 3-Column Core Explanation Strip -->
+      <div class="hero-highlights">
+        <article class="highlight-item">
+          <h2 class="highlight-item__title">Memberi Instruksi ke Komputer</h2>
+          <p class="highlight-item__desc">
+            Instruksi ditulis dalam bentuk kode yang mengikuti aturan atau sintaks dari bahasa pemrograman yang digunakan.
+          </p>
+        </article>
+        <article class="highlight-item">
+          <h2 class="highlight-item__title">Mengolah Data &amp; Informasi</h2>
+          <p class="highlight-item__desc">
+            Digunakan untuk mengolah dan menyimpan data serta membangun sistem informasi dan solusi atas berbagai masalah.
+          </p>
+        </article>
+        <article class="highlight-item">
+          <h2 class="highlight-item__title">Beragam Perangkat Lunak</h2>
+          <p class="highlight-item__desc">
+            Memungkinkan pembuatan aplikasi desktop, website, aplikasi mobile, game, sistem pengolahan data, hingga otomatisasi.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Asymmetric 2x2 Bento Grid (Fungsi Bahasa Pemrograman) -->
+    <section class="section-block" id="fungsi">
+      <div class="container-bento">
+        <header class="section-header">
+          <h2 class="section-title">Fungsi Bahasa Pemrograman<br />dalam Pengembangan Perangkat Lunak</h2>
+          <p class="section-subtitle">
+            Bahasa pemrograman membantu manusia memberikan perintah kepada komputer untuk membuat berbagai aplikasi, mengolah data, dan mengotomatisasi pekerjaan.
+          </p>
+        </header>
+
+        <div class="bento-stack">
+          <!-- Row 1: Wide Dark Left (7fr) + Narrow Sand Right (5fr) -->
+          <div class="bento-row bento-row--top">
+            <article class="bento-card bento-card--dark">
+              <div class="bento-card__visual">
+                <div class="bento-mini-code" aria-hidden="true">
+                  // Contoh instruksi sintaks<br />
+                  kode -&gt; aturan sintaks -&gt; tugas komputer
+                </div>
+              </div>
+              <div class="bento-card__body">
+                <h3 class="bento-card__title">Memberikan Perintah &amp; Solusi Masalah</h3>
+                <p class="bento-card__text">
+                  Memberikan perintah kepada komputer melalui kode sesuai sintaks untuk membuat solusi guna menyelesaikan masalah secara tepat.
+                </p>
+              </div>
+            </article>
+
+            <article class="bento-card bento-card--sand">
+              <div class="bento-card__visual">
+                <div class="bento-chip-cloud">
+                  <span class="bento-chip">Pengolahan Data</span>
+                  <span class="bento-chip">Penyimpanan</span>
+                  <span class="bento-chip">Sistem Informasi</span>
+                </div>
+              </div>
+              <div class="bento-card__body">
+                <h3 class="bento-card__title">Mengolah dan Menyimpan Data</h3>
+                <p class="bento-card__text">
+                  Mengolah dan menyimpan data serta membuat aplikasi dan sistem informasi yang terstruktur.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Row 2: Narrow Taupe Left (5fr) + Wide Sage Right (7fr) -->
+          <div class="bento-row bento-row--bottom">
+            <article class="bento-card bento-card--taupe">
+              <div class="bento-card__visual">
+                <span class="bento-step-pill">Tugas Berulang &rarr; Otomatis</span>
+              </div>
+              <div class="bento-card__body">
+                <h3 class="bento-card__title">Mengotomatisasi Pekerjaan</h3>
+                <p class="bento-card__text">
+                  Mengotomatisasi pekerjaan yang dilakukan secara berulang agar komputer menjalankannya sesuai instruksi.
+                </p>
+              </div>
+            </article>
+
+            <article class="bento-card bento-card--sage">
+              <div class="bento-card__visual">
+                <div class="bento-platform-grid" aria-hidden="true">
+                  <div class="bento-platform-item">Aplikasi Desktop</div>
+                  <div class="bento-platform-item">Website &amp; Server</div>
+                  <div class="bento-platform-item">Aplikasi Mobile</div>
+                  <div class="bento-platform-item">Game &amp; Engine</div>
+                </div>
+              </div>
+              <div class="bento-card__body">
+                <h3 class="bento-card__title">Mengembangkan Aplikasi &amp; Website</h3>
+                <p class="bento-card__text">
+                  Mengembangkan website dan aplikasi mobile, aplikasi desktop, game, serta sistem pengolahan data.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 3-Card Showcase + Complete 6-Language Explorer -->
+    <section class="section-block" id="bahasa">
+      <div class="container-main">
+        <header class="section-header">
+          <h2 class="section-title">Enam Bahasa Pemrograman,<br />Karakteristik &amp; Kegunaannya</h2>
+          <p class="section-subtitle">
+            Pelajari pengertian, karakteristik, kegunaan, contoh kode, kelebihan, dan kekurangan dari C++, Python, Java, JavaScript, PHP, dan C#.
+          </p>
+        </header>
+
+        <!-- 3-Card Group Showcase (Matching Reference Bottom 3-Col Strip) -->
+        <div class="showcase-grid">
+          <article class="showcase-card showcase-card--1">
+            <span class="showcase-card__tag">C++ &amp; C#</span>
+            <div>
+              <h3 class="showcase-card__title">Performa, Sistem &amp; Game</h3>
+              <p class="showcase-card__desc">
+                C++ unggul untuk kinerja tinggi dan pengelolaan memori langsung; C# terintegrasi dengan .NET untuk desktop, web, dan game Unity.
+              </p>
+            </div>
+          </article>
+          <article class="showcase-card showcase-card--2">
+            <span class="showcase-card__tag">Python &amp; Java</span>
+            <div>
+              <h3 class="showcase-card__title">Data, AI &amp; Sistem Perusahaan</h3>
+              <p class="showcase-card__desc">
+                Python berfokus pada sintaks sederhana, analisis data, AI, dan otomatisasi; Java bersifat portabel melalui JVM untuk aplikasi berskala besar.
+              </p>
+            </div>
+          </article>
+          <article class="showcase-card showcase-card--3">
+            <span class="showcase-card__tag">JavaScript &amp; PHP</span>
+            <div>
+              <h3 class="showcase-card__title">Website Interaktif &amp; Dinamis</h3>
+              <p class="showcase-card__desc">
+                JavaScript membuat halaman website interaktif di browser maupun server Node.js; PHP memproses data backend dan basis data.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Full Interactive 6-Language Explorer -->
+        <div id="bahasa-explorer">
+          <div class="lang-filter-bar" id="langFilterBar" role="group" aria-label="Filter bahasa pemrograman"></div>
+          <div class="languages-grid" id="languagesGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Tabel Perbandingan Singkat -->
+    <section class="section-block" id="perbandingan">
+      <div class="container-main">
+        <header class="section-header">
+          <h2 class="section-title">Perbandingan Singkat</h2>
+          <p class="section-subtitle">
+            Ringkasan penggunaan umum serta contoh teknologi atau lingkungan dari keenam bahasa pemrograman.
+          </p>
+        </header>
+
+        <div class="table-toolbar">
+          <label class="sr-only" for="tableSearchInput">Cari bahasa, penggunaan umum, atau teknologi</label>
+          <input
+            type="search"
+            id="tableSearchInput"
+            class="search-input"
+            placeholder="Cari bahasa atau teknologi (mis. React, Python)..."
+          />
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">Bahasa</th>
+                  <th scope="col">Penggunaan Umum</th>
+                  <th scope="col">Contoh Teknologi atau Lingkungan</th>
+                </tr>
+              </thead>
+              <tbody id="comparisonBody"></tbody>
+            </table>
+          </div>
+          <p class="empty-state" id="tableEmptyState" hidden>
+            Tidak ada baris perbandingan yang cocok dengan pencarian Anda.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Cara Memilih Bahasa Pemrograman -->
+    <section class="section-block" id="memilih">
+      <div class="container-main">
+        <header class="section-header">
+          <h2 class="section-title">Cara Memilih Bahasa Pemrograman</h2>
+          <p class="section-subtitle">
+            Pemilihan bahasa pemrograman sebaiknya disesuaikan dengan tujuan proyek yang ingin dikerjakan.
+          </p>
+        </header>
+
+        <div class="guide-grid" id="guideGrid"></div>
+
+        <p class="guide-note">
+          Tidak ada satu bahasa pemrograman yang paling baik untuk semua kebutuhan. Setiap bahasa memiliki kelebihan, kekurangan, dan bidang penggunaan masing-masing.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 7: Istilah Penting (Glosarium) -->
+    <section class="section-block" id="istilah">
+      <div class="container-main">
+        <header class="section-header">
+          <h2 class="section-title">Istilah Penting</h2>
+          <p class="section-subtitle">
+            Sepuluh istilah dasar pemrograman yang perlu diketahui saat mempelajari keenam bahasa pemrograman.
+          </p>
+        </header>
+
+        <div class="table-toolbar">
+          <label class="sr-only" for="glossarySearchInput">Cari istilah penting</label>
+          <input
+            type="search"
+            id="glossarySearchInput"
+            class="search-input"
+            placeholder="Cari istilah (mis. Sintaks, Compiler, Backend)..."
+          />
+        </div>
+
+        <div class="glossary-grid" id="glossaryGrid"></div>
+        <p class="empty-state" id="glossaryEmptyState" hidden>
+          Istilah yang dicari tidak ditemukan dalam daftar materi.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 6: Kesimpulan -->
+    <section class="section-block" id="kesimpulan">
+      <div class="container-main">
+        <article class="conclusion-card">
+          <div>
+            <h2 class="conclusion-card__title">Kesimpulan</h2>
+            <p class="conclusion-card__text">
+              Bahasa pemrograman merupakan alat utama untuk membuat komputer menjalankan instruksi dan menyelesaikan berbagai permasalahan. C++, Python, Java, JavaScript, PHP, dan C# adalah enam contoh bahasa pemrograman yang memiliki karakteristik serta kegunaan berbeda.
+            </p>
+            <p class="conclusion-card__text">
+              Untuk mempelajarinya, seseorang sebaiknya memahami konsep dasar seperti variabel, tipe data, operator, percabangan, perulangan, fungsi, dan struktur data. Setelah memahami dasar tersebut, proses mempelajari bahasa pemrograman lain akan menjadi lebih mudah.
+            </p>
+          </div>
+          <aside class="concepts-panel" aria-label="Konsep dasar pemrograman">
+            <h3 class="concepts-panel__title">7 Konsep Dasar untuk Dipelajari</h3>
+            <div class="concepts-pills">
+              <span class="concept-pill">Variabel</span>
+              <span class="concept-pill">Tipe data</span>
+              <span class="concept-pill">Operator</span>
+              <span class="concept-pill">Percabangan</span>
+              <span class="concept-pill">Perulangan</span>
+              <span class="concept-pill">Fungsi</span>
+              <span class="concept-pill">Struktur data</span>
+            </div>
+          </aside>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-nav">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">6 Bahasa</div>
+          <p class="footer-desc">
+            Materi pembelajaran: Mengenal 6 Bahasa Pemrograman (C++, Python, Java, JavaScript, PHP, dan C#).
+          </p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#pengertian">Pengertian</a></li>
+          <li><a href="#fungsi">Fungsi</a></li>
+          <li><a href="#bahasa">Bahasa</a></li>
+          <li><a href="#perbandingan">Perbandingan</a></li>
+          <li><a href="#memilih">Cara Memilih</a></li>
+          <li><a href="#istilah">Istilah</a></li>
+          <li><a href="#kesimpulan">Kesimpulan</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>Disusun sesuai materi sumber: materi-6-bahasa-pemrograman.md</span>
+        <span>6 Bahasa Pemrograman &bull; Panduan Dasar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
