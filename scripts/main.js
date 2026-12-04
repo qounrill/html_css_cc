@@ -63,42 +63,74 @@
   /* 2. Curved Hero Panoramic Gallery */
   const galleryStage = document.getElementById("curvedGalleryStage");
 
-  function renderCurvedGallery() {
+
+function renderCurvedGallery() {
     if (!galleryStage) return;
 
-    const ghostLeft = '<div class="gallery-card gallery-card--ghost-left" aria-hidden="true"></div>';
-    const ghostRight = '<div class="gallery-card gallery-card--ghost-right" aria-hidden="true"></div>';
+    const logos = {
+        cpp: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
+        python: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+        java: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+        javascript: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+        php: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
+        csharp: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+    };
+
+    const ghostLeft = `
+        <div class="gallery-card gallery-card--ghost-left"
+             aria-hidden="true"></div>
+    `;
+
+    const ghostRight = `
+        <div class="gallery-card gallery-card--ghost-right"
+             aria-hidden="true"></div>
+    `;
 
     const cardsMarkup = data.languages
-      .map(
-        (lang) => `
-      <button
-        type="button"
-        class="gallery-card"
-        data-pos="${lang.pos}"
-        data-lang-id="${lang.id}"
-        aria-label="Lihat materi ${escapeHtml(lang.name)}"
-      >
-        <span class="gallery-card__badge">${escapeHtml(lang.letter)}. ${escapeHtml(lang.shortBadge)}</span>
-        <code class="gallery-card__code">${escapeHtml(lang.shortPreview)}</code>
-        <span class="gallery-card__footer">
-          <span class="gallery-card__name">${escapeHtml(lang.name)}</span>
-          <span class="gallery-card__role">${escapeHtml(lang.roleSummary)}</span>
-        </span>
-      </button>
-    `
-      )
-      .join("");
+        .map((lang) => `
+            <button
+                type="button"
+                class="gallery-card"
+                data-pos="${lang.pos}"
+                data-lang-id="${lang.id}"
+                aria-label="Lihat materi ${escapeHtml(lang.name)}"
+            >
+                <span class="gallery-card__badge">
+                    ${escapeHtml(lang.letter)}. ${escapeHtml(lang.shortBadge)}
+                </span>
+
+                <div class="gallery-card__logo-wrap">
+                    <img
+                        class="gallery-card__logo"
+                        src="${logos[lang.id]}"
+                        alt="Logo ${escapeHtml(lang.name)}"
+                        loading="lazy"
+                    >
+                </div>
+
+                <span class="gallery-card__footer">
+                    <span class="gallery-card__name">
+                        ${escapeHtml(lang.name)}
+                    </span>
+
+                    <span class="gallery-card__role">
+                        ${escapeHtml(lang.roleSummary)}
+                    </span>
+                </span>
+            </button>
+        `)
+        .join("");
 
     galleryStage.innerHTML = ghostLeft + cardsMarkup + ghostRight;
 
     galleryStage.querySelectorAll("[data-lang-id]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const langId = btn.getAttribute("data-lang-id");
-        selectLanguage(langId, true);
-      });
+        btn.addEventListener("click", () => {
+            const langId = btn.getAttribute("data-lang-id");
+            selectLanguage(langId, true);
+        });
     });
-  }
+}
+
 
   /* 3. Explorer 6 Bahasa Pemrograman */
   const filterBar = document.getElementById("langFilterBar");
