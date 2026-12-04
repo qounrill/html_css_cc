@@ -48,7 +48,7 @@ int main() {
       pos: 2,
       swatchColor: "#1f2730",
       roleSummary: "Data, AI & Otomatisasi",
-      shortPreview: 'nama = "Aji"\nprint("Halo,", nama)',
+      shortPreview: 'nama = "budi"\nprint("Halo,", nama)',
       definition:
         "Python adalah bahasa pemrograman tingkat tinggi yang dikenal memiliki sintaks sederhana dan mudah dibaca. Python sering digunakan oleh pemula karena penulisannya relatif mudah dipahami.",
       characteristics: [
@@ -64,7 +64,7 @@ int main() {
         "Pembuatan aplikasi dan prototipe.",
       ],
       codeLang: "python",
-      code: `nama = "Aji"
+      code: `nama = "budi"
 print("Halo,", nama)`,
       pros: "Mudah dipelajari, memiliki banyak pustaka, dan cocok untuk berbagai bidang.",
       cons: "Pada sejumlah kebutuhan komputasi, kinerjanya dapat lebih lambat dibandingkan bahasa yang dikompilasi seperti C++.",
@@ -113,7 +113,7 @@ print("Halo,", nama)`,
       pos: 4,
       swatchColor: "#9c667c",
       roleSummary: "Web Interaktif",
-      shortPreview: 'let nama = "Aji";\nconsole.log("Halo, " + nama);',
+      shortPreview: 'let nama = "budi";\nconsole.log("Halo, " + nama);',
       definition:
         "JavaScript adalah bahasa pemrograman yang banyak digunakan untuk membuat halaman website menjadi interaktif. JavaScript dapat berjalan di browser dan juga di server menggunakan lingkungan seperti Node.js.",
       characteristics: [
@@ -129,7 +129,7 @@ print("Halo,", nama)`,
         "Mengembangkan backend menggunakan Node.js.",
       ],
       codeLang: "javascript",
-      code: `let nama = "Aji";
+      code: `let nama = "budi";
 console.log("Halo, " + nama);`,
       pros: "Didukung oleh hampir semua browser modern dan dapat digunakan untuk frontend maupun backend.",
       cons: "Perilaku bahasa dan ekosistemnya cukup luas sehingga pemula perlu memahami konsep-konsepnya secara bertahap.",
@@ -144,7 +144,7 @@ console.log("Halo, " + nama);`,
       pos: 5,
       swatchColor: "#756074",
       roleSummary: "Web Dinamis & Server",
-      shortPreview: '$nama = "Aji";\necho "Halo, " . $nama;',
+      shortPreview: '$nama = "budi";\necho "Halo, " . $nama;',
       definition:
         "PHP adalah bahasa pemrograman yang umum digunakan untuk pengembangan web, terutama pada bagian server (backend). PHP dapat memproses data dari pengguna dan berinteraksi dengan basis data.",
       characteristics: [
@@ -161,7 +161,7 @@ console.log("Halo, " + nama);`,
       ],
       codeLang: "php",
       code: `<?php
-$nama = "Aji";
+$nama = "budi";
 echo "Halo, " . $nama;
 ?>`,
       pros: "Banyak digunakan untuk website, relatif mudah untuk memulai pengembangan web, dan memiliki ekosistem yang matang.",
@@ -177,7 +177,7 @@ echo "Halo, " . $nama;
       pos: 6,
       swatchColor: "#7d5140",
       roleSummary: "Desktop, Web & Game",
-      shortPreview: 'string nama = "Aji";\nConsole.WriteLine("Halo, " + nama);',
+      shortPreview: 'string nama = "budi";\nConsole.WriteLine("Halo, " + nama);',
       definition:
         "C# (dibaca: C Sharp) adalah bahasa pemrograman yang dikembangkan oleh Microsoft dan menjadi bagian dari ekosistem .NET. C# mendukung pemrograman berorientasi objek dan banyak digunakan untuk membuat aplikasi.",
       characteristics: [
@@ -197,7 +197,7 @@ echo "Halo, " . $nama;
 
 class Program {
     static void Main() {
-        string nama = "Aji";
+        string nama = "budi";
         Console.WriteLine("Halo, " + nama);
     }
 }`,
